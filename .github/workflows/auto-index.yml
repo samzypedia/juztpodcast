@@ -30,7 +30,7 @@ jobs:
       - name: Commit & Push File Index Otomatis
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "podcast@*/kategori/index.json" "podcast@*/kategori/*/index.json"
-          git diff --staged --quiet || git commit -m "chore: auto-update kategori & series index"
+          git config user.email "github-actions[bot]@://github.com"
+          git add "podcast@*/index.json" "podcast@*/kategori/index.json" "podcast@*/kategori/*/index.json"
+          git diff --staged --quiet || git commit -m "chore: auto-update master, kategori & series index"
           git push
