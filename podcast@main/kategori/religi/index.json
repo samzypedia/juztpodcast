@@ -1,0 +1,30 @@
+{
+  "category": {
+    "id": "cat_religi",
+    "slug": "religi",
+    "name": "Religi"
+  },
+  "series": [
+    {
+      "id": "kisah_25_nabi_dan_rasul",
+      "slug": "kisah-nabi-dan-rasul",
+      "title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "Assalamu'alaikum warahmatullahi wabarakatuh, Sahabat Umat Muslim! ",
+      "thumbnail": "https://i.ytimg.com/vi/suzwvHamEus/hqdefault.jpg",
+      "author": "Umat Muslim",
+      "total_episodes": 25,
+      "endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "tags": [
+        "kisah_nabi",
+        "nabi_adam",
+        "nabi_adam_dan_hawa",
+        "penciptaan_manusia",
+        "khalifah_di_bumi"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
+    }
+  ]
+}
