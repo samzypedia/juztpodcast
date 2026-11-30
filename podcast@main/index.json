@@ -1,0 +1,355 @@
+{
+  "server": {
+    "current": "main",
+    "folder": "podcast@main",
+    "name": "Indonesia",
+    "available_servers": [
+      {
+        "code": "main",
+        "folder": "podcast@main",
+        "name": "Indonesia"
+      }
+    ]
+  },
+  "stats": {
+    "total_categories": 1,
+    "total_series": 1,
+    "total_episodes": 25
+  },
+  "categories": [
+    {
+      "id": "cat_religi",
+      "slug": "religi",
+      "name": "Religi",
+      "thumbnail": "https://i.ytimg.com/vi/suzwvHamEus/hqdefault.jpg",
+      "total_series": 1,
+      "endpoint": "kategori/religi/index.json",
+      "status": "published"
+    }
+  ],
+  "series": [
+    {
+      "id": "kisah_25_nabi_dan_rasul",
+      "slug": "kisah-nabi-dan-rasul",
+      "title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "Assalamu'alaikum warahmatullahi wabarakatuh, Sahabat Umat Muslim! ",
+      "thumbnail": "https://i.ytimg.com/vi/suzwvHamEus/hqdefault.jpg",
+      "author": "Umat Muslim",
+      "total_episodes": 25,
+      "endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "tags": [
+        "kisah_nabi",
+        "nabi_adam",
+        "nabi_adam_dan_hawa",
+        "penciptaan_manusia",
+        "khalifah_di_bumi"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
+    }
+  ],
+  "episodes_index": [
+    {
+      "id": "yt_197367657891",
+      "title": "Kisah Nabi Adam AS || Dari Penciptaan Hingga Wafat, Awal Sejarah Manusia.",
+      "episode": 1,
+      "thumbnail": "https://i.ytimg.com/vi/suzwvHamEus/hqdefault.jpg",
+      "video_id": "suzwvHamEus",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657892",
+      "title": "Kisah Nabi Idris AS || Permintaan Merasakan Sakaratul Maut dan Perjalanan ke Surga & Neraka.",
+      "episode": 2,
+      "thumbnail": "https://i.ytimg.com/vi/q6bagycPmb8/hqdefault.jpg",
+      "video_id": "q6bagycPmb8",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657893",
+      "title": "Kisah Nabi Nuh AS || Kenapa Dibenci Kaumnya? Ini Rahasia di Balik Dakwah yang Ditolak!",
+      "episode": 3,
+      "thumbnail": "https://i.ytimg.com/vi/a3modYa32lc/hqdefault.jpg",
+      "video_id": "a3modYa32lc",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657894",
+      "title": "Kisah Nabi Hud AS || Perjuangan Melawan Kesombongan Kaum Raksasa.",
+      "episode": 4,
+      "thumbnail": "https://i.ytimg.com/vi/5FU7SGJIsXM/hqdefault.jpg",
+      "video_id": "5FU7SGJIsXM",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657895",
+      "title": "Kisah Nabi Saleh AS || Lengkap Dari Mukjizat hingga Azab Kaum Tsamud.",
+      "episode": 5,
+      "thumbnail": "https://i.ytimg.com/vi/D92nfs9ctFM/hqdefault.jpg",
+      "video_id": "D92nfs9ctFM",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657896",
+      "title": "Kisah Nabi Ibrahim AS || Sang Penghancur Berhala dan Perjuangan Menghadapi Raja Namrud.",
+      "episode": 6,
+      "thumbnail": "https://i.ytimg.com/vi/0zfnV3_tIS4/hqdefault.jpg",
+      "video_id": "0zfnV3_tIS4",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657897",
+      "title": "Kisah Nabi Luth AS || Azab Dahsyat Bagi Kaum Sodom!",
+      "episode": 7,
+      "thumbnail": "https://i.ytimg.com/vi/Lhp5tfxkC8A/hqdefault.jpg",
+      "video_id": "Lhp5tfxkC8A",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657898",
+      "title": "Kisah Nabi Ismail AS || Bagaimana Ka'bah Dibangun Bersama Nabi Ibrahim AS?",
+      "episode": 8,
+      "thumbnail": "https://i.ytimg.com/vi/aFKfxO8QjbM/hqdefault.jpg",
+      "video_id": "aFKfxO8QjbM",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657899",
+      "title": "Kisah Nabi Ishaq AS || Membantu Nabi Ibrahim AS menyebarkan Dakwahnya.",
+      "episode": 9,
+      "thumbnail": "https://i.ytimg.com/vi/0yirLcXOWmg/hqdefault.jpg",
+      "video_id": "0yirLcXOWmg",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657900",
+      "title": "Kisah Nabi Yaqub AS || Doa Pilu Sang Ayah Saat Kehilangan Nabi Yusuf AS.",
+      "episode": 10,
+      "thumbnail": "https://i.ytimg.com/vi/wiJNF_QQZSc/hqdefault.jpg",
+      "video_id": "wiJNF_QQZSc",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657901",
+      "title": "Kisah Nabi Yusuf AS || Ketampanan yang Mengguncang wanita Mesir.",
+      "episode": 11,
+      "thumbnail": "https://i.ytimg.com/vi/0NQGCXf-DOI/hqdefault.jpg",
+      "video_id": "0NQGCXf-DOI",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657902",
+      "title": "Kisah Nabi Ayyub AS || 18 Tahun menderita Sakit, Doa yang Menembus Langit.",
+      "episode": 12,
+      "thumbnail": "https://i.ytimg.com/vi/K-HSJ90Gzg0/hqdefault.jpg",
+      "video_id": "K-HSJ90Gzg0",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657903",
+      "title": "Kisah Nabi Syu'aib AS || Tragedi Azab Mengerikan Kaum Madyan.",
+      "episode": 13,
+      "thumbnail": "https://i.ytimg.com/vi/5sViEaWNORE/hqdefault.jpg",
+      "video_id": "5sViEaWNORE",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657904",
+      "title": "Kisah Nabi Musa AS || Azab Mengerikan Fir’aun dan Kaumnya.",
+      "episode": 14,
+      "thumbnail": "https://i.ytimg.com/vi/PvHD_7BaxcY/hqdefault.jpg",
+      "video_id": "PvHD_7BaxcY",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657905",
+      "title": "Kisah Nabi Harun AS || Samiri Merusak Ahlak kaum Bani Israil.",
+      "episode": 15,
+      "thumbnail": "https://i.ytimg.com/vi/AhdT3QS74ak/hqdefault.jpg",
+      "video_id": "AhdT3QS74ak",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657906",
+      "title": "Kisah Nabi Dzulkifli AS || Jarang Dibahas Namun Penuh Hikmah.",
+      "episode": 16,
+      "thumbnail": "https://i.ytimg.com/vi/gT4BhULasmM/hqdefault.jpg",
+      "video_id": "gT4BhULasmM",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657907",
+      "title": "Kisah Nabi Daud AS || Raja Adil dan Ayah dari Nabi Sulaiman yang Berkuasa!",
+      "episode": 17,
+      "thumbnail": "https://i.ytimg.com/vi/mAMtOtN5hY4/hqdefault.jpg",
+      "video_id": "mAMtOtN5hY4",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657908",
+      "title": "[Full Version] Kisah Nabi Sulaiman AS || Raja Tak Tertandingi dengan Mukjizat Luar Biasa.",
+      "episode": 18,
+      "thumbnail": "https://i.ytimg.com/vi/dkhQpgluTdQ/hqdefault.jpg",
+      "video_id": "dkhQpgluTdQ",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657909",
+      "title": "Kisah Nabi Ilyas AS || Diangkat ke Langit dan Hidup Hingga Hari Ini?",
+      "episode": 19,
+      "thumbnail": "https://i.ytimg.com/vi/PqYfVG6Aago/hqdefault.jpg",
+      "video_id": "PqYfVG6Aago",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657910",
+      "title": "Kisah Nabi Ilyasa AS || Penerus Dakwah Nabi Ilyas di Tengah Bani Israil.",
+      "episode": 20,
+      "thumbnail": "https://i.ytimg.com/vi/qYcVVFM8ZIk/hqdefault.jpg",
+      "video_id": "qYcVVFM8ZIk",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657911",
+      "title": "Kisah Nabi Yunus AS || Meninggalkan Kaumnya Hingga Ditelan Ikan Paus.",
+      "episode": 21,
+      "thumbnail": "https://i.ytimg.com/vi/wm6c9DBWaug/hqdefault.jpg",
+      "video_id": "wm6c9DBWaug",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657912",
+      "title": "Kisah Nabi Zakaria AS & Nabi Yahya AS || Tragis, Pilu di Akhir Hayat Perjuangannya.",
+      "episode": 22,
+      "thumbnail": "https://i.ytimg.com/vi/0C3qouPH_gQ/hqdefault.jpg",
+      "video_id": "0C3qouPH_gQ",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657913",
+      "title": "Kisah Nabi Yahya AS || Teguh, Penyayang & Penuh Hikmah Sejak Muda.",
+      "episode": 23,
+      "thumbnail": "https://i.ytimg.com/vi/w0eRBOy9P2s/hqdefault.jpg",
+      "video_id": "w0eRBOy9P2s",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657914",
+      "title": "Kisah Nabi Isa AS || Lengkap dari Sebelum Kelahiran Sampai di Angkat Ke Langit.",
+      "episode": 24,
+      "thumbnail": "https://i.ytimg.com/vi/f-Mr_cxHLRE/hqdefault.jpg",
+      "video_id": "f-Mr_cxHLRE",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_197367657915",
+      "title": "[FULL VERSION] Kisah Nabi Muhammad SAW‼️ Perjalanan Hidup Rasulullah Lengkap.",
+      "episode": 25,
+      "thumbnail": "https://i.ytimg.com/vi/FG-Tc205LWU/hqdefault.jpg",
+      "video_id": "FG-Tc205LWU",
+      "series_slug": "kisah-nabi-dan-rasul",
+      "series_title": "Kisah Nabi Dan Rasul",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    }
+  ]
+}
