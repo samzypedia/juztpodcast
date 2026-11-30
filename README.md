@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="https://samzypedia.my.id" alt="Juztify App Logo" width="180" />
+  <img src="https://samzypedia.my.id/asset/uploads/1000266693.png" alt="Juztify App Logo" width="275" />
   <h1>🎙️ JuztPodcast — Static JSON API & CDN</h1>
   <p>
     <strong>Repositori Pusat Kurasi Metadata Podcast & Series Terstruktur oleh Juztify App Indonesia</strong>
   </p>
 
   <p>
-    <img src="https://shields.io" alt="jsDelivr CDN" />
-    <img src="https://shields.io" alt="JSON API" />
-    <img src="https://shields.io" alt="GitHub Actions" />
-    <img src="https://shields.io" alt="Non-Commercial License" />
+    <img src="https://img.shields.io/badge/CDN-jsDelivr-e84d3d?logo=jsdelivr&logoColor=white" alt="jsDelivr CDN" />
+    <img src="https://img.shields.io/badge/API-JSON-000000?logo=json&logoColor=white" alt="JSON API" />
+    <img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" />
+    <img src="https://img.shields.io/badge/License-Non--Commercial-orange" alt="Non-Commercial License" />
   </p>
 </div>
 
