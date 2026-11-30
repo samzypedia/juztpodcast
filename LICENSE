@@ -1,0 +1,62 @@
+JUZTIFY APP INDONESIA NON-COMMERCIAL PUBLIC DATA LICENSE (v1.1)
+Copyright (c) 2026 Juztify App Indonesia (samzypedia). All rights reserved.
+
+This License governs the use of the curated dataset, JSON schemas, API endpoints,
+and directory structures ("Data") hosted in this repository across ALL platforms
+(including but not limited to Android, iOS, Web, Desktop, and Smart TV applications).
+
+1. GRANT OF NON-COMMERCIAL LICENSE ONLY (HANYA UNTUK NON-KOMERSIAL)
+   Permission is hereby granted, free of charge, to any third party to access,
+   integrate, and display this Data strictly for NON-COMMERCIAL purposes only.
+   - "Non-Commercial" means the application, website, or service using this Data
+     MUST NOT generate direct or indirect revenue from it (including in-app ads,
+     subscriptions, paywalls, paid downloads, or commercial data resale).
+   - Commercial use by any third party is STRICTLY PROHIBITED without prior
+     written permission from Juztify App Indonesia.
+   - Reservation of Owner Rights: As the sole copyright owner and creator, Juztify
+     App Indonesia retains full, unrestricted rights to use, monetize, display
+     advertisements, and distribute this Data commercially within its own official
+     applications and services.
+
+2. MANDATORY ATTRIBUTION (WAJIB MENCANTUMKAN NAMA PEMILIK)
+   Every public application, website, or platform using this Data MUST clearly and
+   prominently display credit to the owner using the exact name:
+   "Juztify App Indonesia"
+
+3. MANDATORY LOGO DISPLAY (WAJIB MENYERTAKAN LOGO RESMI)
+   Every interface displaying this Data MUST visibly include the official Juztify App
+   logo sourced from:
+   https://samzypedia.my.id/asset/uploads/1000266693.png
+   (The logo must remain clearly visible and must not be altered, cropped, or
+   distorted in any manner).
+
+4. STRICT PROHIBITION OF FALSE AFFILIATION OR ENDORSEMENT (LARANGAN KLAIM AFILIASI)
+   Third-party users are STRICTLY PROHIBITED from using any wording, label, badge,
+   or implication—in Indonesian, English, or any other language—that claims or
+   implies official cooperation, connection, or legal authorization, including but
+   not limited to:
+   - "Bekerja sama dengan Juztify" / "In partnership with Juztify"
+   - "Terhubung dengan Juztify" / "Affiliated/Connected with Juztify"
+   - "Berizin oleh Juztify" / "Licensed/Authorized by Juztify"
+   - Or any similar phrasing protected under trademark, copyright, and unfair
+     competition laws.
+
+5. THIRD-PARTY MEDIA DISCLAIMER
+   This Data provides curated metadata and public embed links pointing to external
+   platforms (such as YouTube). All copyrights for the underlying audio/video
+   content belong exclusively to their respective original creators.
+
+6. AUTOMATIC TERMINATION & DMCA ENFORCEMENT
+   Any breach of the terms above—including using this Data in an ad-supported or
+   paid app, omitting the owner's name/logo, or falsely claiming affiliation—
+   automatically terminates all rights granted under this License. Juztify App
+   Indonesia reserves the full right to issue DMCA takedown notices and copyright
+   infringement reports to Google Play Store, Apple App Store, GitHub, hosting
+   providers, and CDN networks to remove non-compliant apps or repositories.
+
+7. DISCLAIMER OF WARRANTY
+   THE DATA IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL JUZTIFY APP INDONESIA
+   BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF
+   THE DATA.
