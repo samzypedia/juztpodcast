@@ -27,6 +27,27 @@
       "updated_at": "2026-12-01T00:00:00+07:00"
     },
     {
+      "id": "renungan_iman",
+      "slug": "renungan-iman",
+      "title": "Renungan Iman",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "Episode podcast SUARA BERKELAS bersama Ustadz Haris Abu Naufal yang membahas cara menenangkan hati dari rasa overthinking melalui keyakinan pada pertolongan dan kebersamaan Allah SWT.",
+      "thumbnail": "https://i.ytimg.com/vi/3mF145SLD4c/hqdefault.jpg",
+      "author": "SUARA BERKELAS",
+      "total_episodes": 4,
+      "endpoint": "kategori/religi/series/renungan-iman/index.json",
+      "tags": [
+        "suara_berkelas",
+        "podcast_islam",
+        "anti_overthinking",
+        "tawakal",
+        "nasihat_islam"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
+    },
+    {
       "id": "sirah_nabawiyah_podcast",
       "slug": "sirah-nabawiyah-podcast",
       "title": "Sirah Nabawiyah Podcast",
