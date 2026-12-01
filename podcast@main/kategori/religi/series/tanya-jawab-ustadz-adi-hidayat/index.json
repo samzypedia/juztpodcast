@@ -1,3 +1,4 @@
+
 [
   {
     "id": "yt_202612010001",
@@ -12,17 +13,20 @@
       "original_author": "Ummu Haniya"
     },
     "uploaded_by": {
-      "username": "kisahrasul_id"
+      "username": "@ummuhaniya"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "tanya_jawab_ustadz_adi_hidayat",
-      "playlist_url": "https://www.youtube.com/playlist?list=PL3iW_rlEoH5Il9a_KEIcrHoGs2Pr1TYom",
       "episode": 1,
       "category": "Religi",
-      "tags": ["tanya_jawab_uah", "ustadz_adi_hidayat", "hukum_islam", "ibadah_dan_akhlak", "keluarga_dan_rezeki"],
-      "views": 0,
-      "shares": 0,
+      "tags": [
+        "tanya_jawab_uah",
+        "ustadz_adi_hidayat",
+        "hukum_islam",
+        "ibadah_dan_akhlak",
+        "keluarga_dan_rezeki"
+      ],
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
@@ -40,17 +44,20 @@
       "original_author": "Amal Sunnah"
     },
     "uploaded_by": {
-      "username": "kisahrasul_id"
+      "username": "@amalsunnah"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "tanya_jawab_ustadz_adi_hidayat",
-      "playlist_url": "https://www.youtube.com/playlist?list=PL3iW_rlEoH5Il9a_KEIcrHoGs2Pr1TYom",
       "episode": 2,
       "category": "Religi",
-      "tags": ["tanya_jawab_uah", "ustadz_adi_hidayat", "kajian_spesial", "pemahaman_agama", "ceramah_uah"],
-      "views": 0,
-      "shares": 0,
+      "tags": [
+        "tanya_jawab_uah",
+        "ustadz_adi_hidayat",
+        "kajian_spesial",
+        "pemahaman_agama",
+        "ceramah_uah"
+      ],
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
@@ -68,17 +75,20 @@
       "original_author": "Amal Sunnah"
     },
     "uploaded_by": {
-      "username": "kisahrasul_id"
+      "username": "@amalsunnah"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "tanya_jawab_ustadz_adi_hidayat",
-      "playlist_url": "https://www.youtube.com/playlist?list=PL3iW_rlEoH5Il9a_KEIcrHoGs2Pr1TYom",
       "episode": 3,
       "category": "Religi",
-      "tags": ["tanya_jawab_uah", "ustadz_adi_hidayat", "kajian_islam", "ibadah", "ceramah_uah"],
-      "views": 0,
-      "shares": 0,
+      "tags": [
+        "tanya_jawab_uah",
+        "ustadz_adi_hidayat",
+        "kajian_islam",
+        "ibadah",
+        "ceramah_uah"
+      ],
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
@@ -96,17 +106,20 @@
       "original_author": "Ummu Haniya"
     },
     "uploaded_by": {
-      "username": "kisahrasul_id"
+      "username": "@ummuhaniya"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "tanya_jawab_ustadz_adi_hidayat",
-      "playlist_url": "https://www.youtube.com/playlist?list=PL3iW_rlEoH5Il9a_KEIcrHoGs2Pr1TYom",
       "episode": 4,
       "category": "Religi",
-      "tags": ["tanya_jawab_uah", "ustadz_adi_hidayat", "isu_kontemporer", "ibadah", "kehidupan_sehari_hari"],
-      "views": 0,
-      "shares": 0,
+      "tags": [
+        "tanya_jawab_uah",
+        "ustadz_adi_hidayat",
+        "isu_kontemporer",
+        "ibadah",
+        "kehidupan_sehari_hari"
+      ],
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
@@ -124,17 +137,20 @@
       "original_author": "Adi Hidayat Official"
     },
     "uploaded_by": {
-      "username": "kisahrasul_id"
+      "username": "@adihidayatofficial"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "tanya_jawab_ustadz_adi_hidayat",
-      "playlist_url": "https://www.youtube.com/playlist?list=PL3iW_rlEoH5Il9a_KEIcrHoGs2Pr1TYom",
       "episode": 5,
       "category": "Religi",
-      "tags": ["kajian_uah", "tanya_jawab_uah", "ustadz_adi_hidayat", "masjid_pusdai", "ceramah_uah"],
-      "views": 0,
-      "shares": 0,
+      "tags": [
+        "kajian_uah",
+        "tanya_jawab_uah",
+        "ustadz_adi_hidayat",
+        "masjid_pusdai",
+        "ceramah_uah"
+      ],
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
