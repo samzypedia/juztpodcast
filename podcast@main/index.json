@@ -51,15 +51,15 @@
     },
     {
       "id": "tanya_jawab_ustadz_adi_hidayat",
-      "slug": "tanya_jawab_ustadz_adi_hidayat",
-      "title": "Tanya_jawab_ustadz_adi_hidayat",
+      "slug": "tanya-jawab-ustadz-adi-hidayat",
+      "title": "Tanya Jawab Ustadz Adi Hidayat",
       "category_slug": "religi",
       "category_name": "Religi",
       "desc": "Kompilasi sesi tanya jawab Ustadz Adi Hidayat (UAH) yang membahas berbagai persoalan kehidupan sehari-hari, hukum Islam dalam situasi modern, serta nasihat terkait keluarga, rezeki, ibadah, dan akhlak berdasarkan perspektif syariat.",
       "thumbnail": "https://i.ytimg.com/vi/7poz1-9Jma4/hqdefault.jpg",
       "author": "Ummu Haniya",
       "total_episodes": 5,
-      "endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "endpoint": "kategori/religi/series/tanya-jawab-ustadz-adi-hidayat/index.json",
       "tags": [
         "tanya_jawab_uah",
         "ustadz_adi_hidayat",
@@ -378,10 +378,10 @@
       "episode": 1,
       "thumbnail": "https://i.ytimg.com/vi/7poz1-9Jma4/hqdefault.jpg",
       "video_id": "7poz1-9Jma4",
-      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
-      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "series_slug": "tanya-jawab-ustadz-adi-hidayat",
+      "series_title": "Tanya Jawab Ustadz Adi Hidayat",
       "category_slug": "religi",
-      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "series_endpoint": "kategori/religi/series/tanya-jawab-ustadz-adi-hidayat/index.json",
       "time_up": "2026-12-01T00:00:00+07:00"
     },
     {
@@ -390,10 +390,10 @@
       "episode": 2,
       "thumbnail": "https://i.ytimg.com/vi/JZ0rRTv7qoo/hqdefault.jpg",
       "video_id": "JZ0rRTv7qoo",
-      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
-      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "series_slug": "tanya-jawab-ustadz-adi-hidayat",
+      "series_title": "Tanya Jawab Ustadz Adi Hidayat",
       "category_slug": "religi",
-      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "series_endpoint": "kategori/religi/series/tanya-jawab-ustadz-adi-hidayat/index.json",
       "time_up": "2026-12-01T00:00:00+07:00"
     },
     {
@@ -402,10 +402,10 @@
       "episode": 3,
       "thumbnail": "https://i.ytimg.com/vi/8FJYvPGpZJQ/hqdefault.jpg",
       "video_id": "8FJYvPGpZJQ",
-      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
-      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "series_slug": "tanya-jawab-ustadz-adi-hidayat",
+      "series_title": "Tanya Jawab Ustadz Adi Hidayat",
       "category_slug": "religi",
-      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "series_endpoint": "kategori/religi/series/tanya-jawab-ustadz-adi-hidayat/index.json",
       "time_up": "2026-12-01T00:00:00+07:00"
     },
     {
@@ -414,10 +414,10 @@
       "episode": 4,
       "thumbnail": "https://i.ytimg.com/vi/b2aWUExntTM/hqdefault.jpg",
       "video_id": "b2aWUExntTM",
-      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
-      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "series_slug": "tanya-jawab-ustadz-adi-hidayat",
+      "series_title": "Tanya Jawab Ustadz Adi Hidayat",
       "category_slug": "religi",
-      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "series_endpoint": "kategori/religi/series/tanya-jawab-ustadz-adi-hidayat/index.json",
       "time_up": "2026-12-01T00:00:00+07:00"
     },
     {
@@ -426,10 +426,10 @@
       "episode": 5,
       "thumbnail": "https://i.ytimg.com/vi/ZZEyo9krqL8/hqdefault.jpg",
       "video_id": "ZZEyo9krqL8",
-      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
-      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "series_slug": "tanya-jawab-ustadz-adi-hidayat",
+      "series_title": "Tanya Jawab Ustadz Adi Hidayat",
       "category_slug": "religi",
-      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "series_endpoint": "kategori/religi/series/tanya-jawab-ustadz-adi-hidayat/index.json",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
   ]
