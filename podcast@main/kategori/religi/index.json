@@ -25,6 +25,27 @@
       ],
       "status": "published",
       "updated_at": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "tanya_jawab_ustadz_adi_hidayat",
+      "slug": "tanya_jawab_ustadz_adi_hidayat",
+      "title": "Tanya_jawab_ustadz_adi_hidayat",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "Kompilasi sesi tanya jawab Ustadz Adi Hidayat (UAH) yang membahas berbagai persoalan kehidupan sehari-hari, hukum Islam dalam situasi modern, serta nasihat terkait keluarga, rezeki, ibadah, dan akhlak berdasarkan perspektif syariat.",
+      "thumbnail": "https://i.ytimg.com/vi/7poz1-9Jma4/hqdefault.jpg",
+      "author": "Ummu Haniya",
+      "total_episodes": 5,
+      "endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "tags": [
+        "tanya_jawab_uah",
+        "ustadz_adi_hidayat",
+        "hukum_islam",
+        "ibadah_dan_akhlak",
+        "keluarga_dan_rezeki"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
     }
   ]
 }

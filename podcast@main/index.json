@@ -13,8 +13,8 @@
   },
   "stats": {
     "total_categories": 1,
-    "total_series": 1,
-    "total_episodes": 25
+    "total_series": 2,
+    "total_episodes": 30
   },
   "categories": [
     {
@@ -22,7 +22,7 @@
       "slug": "religi",
       "name": "Religi",
       "thumbnail": "https://i.ytimg.com/vi/suzwvHamEus/hqdefault.jpg",
-      "total_series": 1,
+      "total_series": 2,
       "endpoint": "kategori/religi/index.json",
       "status": "published"
     }
@@ -45,6 +45,27 @@
         "nabi_adam_dan_hawa",
         "penciptaan_manusia",
         "khalifah_di_bumi"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "tanya_jawab_ustadz_adi_hidayat",
+      "slug": "tanya_jawab_ustadz_adi_hidayat",
+      "title": "Tanya_jawab_ustadz_adi_hidayat",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "Kompilasi sesi tanya jawab Ustadz Adi Hidayat (UAH) yang membahas berbagai persoalan kehidupan sehari-hari, hukum Islam dalam situasi modern, serta nasihat terkait keluarga, rezeki, ibadah, dan akhlak berdasarkan perspektif syariat.",
+      "thumbnail": "https://i.ytimg.com/vi/7poz1-9Jma4/hqdefault.jpg",
+      "author": "Ummu Haniya",
+      "total_episodes": 5,
+      "endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "tags": [
+        "tanya_jawab_uah",
+        "ustadz_adi_hidayat",
+        "hukum_islam",
+        "ibadah_dan_akhlak",
+        "keluarga_dan_rezeki"
       ],
       "status": "published",
       "updated_at": "2026-12-01T00:00:00+07:00"
@@ -349,6 +370,66 @@
       "series_title": "Kisah Nabi Dan Rasul",
       "category_slug": "religi",
       "series_endpoint": "kategori/religi/series/kisah-nabi-dan-rasul/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010001",
+      "title": "1,5 Jam Kumpulan Tanya Jawab dari Berbagai Ceramah Ustadz Adi Hidayat",
+      "episode": 1,
+      "thumbnail": "https://i.ytimg.com/vi/7poz1-9Jma4/hqdefault.jpg",
+      "video_id": "7poz1-9Jma4",
+      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
+      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010002",
+      "title": "Kajian Spesial Diskusi Tanya Jawab❗Ustadz Adi Hidayat",
+      "episode": 2,
+      "thumbnail": "https://i.ytimg.com/vi/JZ0rRTv7qoo/hqdefault.jpg",
+      "video_id": "JZ0rRTv7qoo",
+      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
+      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010003",
+      "title": "Tanya Jawab Terbaru❗Ustadz Adi Hidayat",
+      "episode": 3,
+      "thumbnail": "https://i.ytimg.com/vi/8FJYvPGpZJQ/hqdefault.jpg",
+      "video_id": "8FJYvPGpZJQ",
+      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
+      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010004",
+      "title": "1 Jam Tanya Jawab Ustadz Adi Hidayat Seru Membicarakan Hal Yang Jarang Dibahas",
+      "episode": 4,
+      "thumbnail": "https://i.ytimg.com/vi/b2aWUExntTM/hqdefault.jpg",
+      "video_id": "b2aWUExntTM",
+      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
+      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010005",
+      "title": "[LIVE] Kajian Spesial Tanya Jawab - Ustadz Adi Hidayat",
+      "episode": 5,
+      "thumbnail": "https://i.ytimg.com/vi/ZZEyo9krqL8/hqdefault.jpg",
+      "video_id": "ZZEyo9krqL8",
+      "series_slug": "tanya_jawab_ustadz_adi_hidayat",
+      "series_title": "Tanya_jawab_ustadz_adi_hidayat",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/tanya_jawab_ustadz_adi_hidayat/index.json",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
   ]
