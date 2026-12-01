@@ -5,6 +5,11 @@
     "name": "Indonesia",
     "available_servers": [
       {
+        "code": "ar",
+        "folder": "podcast@ar",
+        "name": "العربية"
+      },
+      {
         "code": "en",
         "folder": "podcast@en",
         "name": "English"

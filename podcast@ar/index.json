@@ -1,0 +1,365 @@
+{
+  "server": {
+    "current": "ar",
+    "folder": "podcast@ar",
+    "name": "العربية",
+    "available_servers": [
+      {
+        "code": "ar",
+        "folder": "podcast@ar",
+        "name": "العربية"
+      },
+      {
+        "code": "en",
+        "folder": "podcast@en",
+        "name": "English"
+      },
+      {
+        "code": "main",
+        "folder": "podcast@main",
+        "name": "Indonesia"
+      }
+    ]
+  },
+  "stats": {
+    "total_categories": 1,
+    "total_series": 1,
+    "total_episodes": 25
+  },
+  "categories": [
+    {
+      "id": "cat_religi",
+      "slug": "religi",
+      "name": "Religi",
+      "thumbnail": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+      "total_series": 1,
+      "endpoint": "kategori/religi/index.json",
+      "status": "published"
+    }
+  ],
+  "series": [
+    {
+      "id": "qisas_al_anbiya_ar",
+      "slug": "qisas_al_anbiya_ar",
+      "title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "الحلقة 1 من سلسلة قصص الأنبياء باللغة العربية: قصة النبي آدم عليه السلام، أول البشر وأول الأنبياء في الإسلام، وما تحمله من عبر ودروس في الإيمان والهداية.",
+      "thumbnail": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+      "author": "Broccole - بروكلي",
+      "total_episodes": 25,
+      "endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "tags": [
+        "nabi_adam",
+        "qisas_al_anbiya",
+        "25_nabi",
+        "kisah_islami",
+        "bahasa_arab"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
+    }
+  ],
+  "episodes_index": [
+    {
+      "id": "yt_202612010301",
+      "title": "قصص الأنبياء كاملة للأطفال | آدم + يوسف + موسى + نوح + عيسى + يونس وأكتر! 🌟 +74 دقيقة",
+      "episode": 1,
+      "thumbnail": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+      "video_id": "AuNcSZD4dK8",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010302",
+      "title": "قصص الأنبياء كاملة للأطفال 🌙✨ | إدريس - نوح - صالح - سليمان",
+      "episode": 2,
+      "thumbnail": "https://i.ytimg.com/vi/WW0bf6KA6Pw/hqdefault.jpg",
+      "video_id": "WW0bf6KA6Pw",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010303",
+      "title": "قصص الأنبياء د.طارق السويدان - شيث- إدريس- نوح - هود عليهم السلام",
+      "episode": 3,
+      "thumbnail": "https://i.ytimg.com/vi/AaozfUDEKjA/hqdefault.jpg",
+      "video_id": "AaozfUDEKjA",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010304",
+      "title": "قصة سيدنا هود عليه السلام | حصريا 2025",
+      "episode": 4,
+      "thumbnail": "https://i.ytimg.com/vi/VWHnjzml7d0/hqdefault.jpg",
+      "video_id": "VWHnjzml7d0",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010305",
+      "title": "قصص الأنبياء كاملة للأطفال 🌙✨ | إدريس - نوح - صالح - سليمان",
+      "episode": 5,
+      "thumbnail": "https://i.ytimg.com/vi/WW0bf6KA6Pw/hqdefault.jpg",
+      "video_id": "WW0bf6KA6Pw",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010306",
+      "title": "شرح جميع معجزات الانبياء في 15 دقيقة",
+      "episode": 6,
+      "thumbnail": "https://i.ytimg.com/vi/2B7BRVGVmss/hqdefault.jpg",
+      "video_id": "2B7BRVGVmss",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010307",
+      "title": "ادم ادريس نوح هود صالح لوط إبراهيم اسماعيل إسحاق يعقوب يوسف شعيب موسى هارون اسماء الأنبياء",
+      "episode": 7,
+      "thumbnail": "https://i.ytimg.com/vi/uQvGWuq-cak/hqdefault.jpg",
+      "video_id": "uQvGWuq-cak",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010308",
+      "title": "النبوة والرسالة - قصص الأنبياء 77/01",
+      "episode": 8,
+      "thumbnail": "https://i.ytimg.com/vi/-InG3p5Oz_U/hqdefault.jpg",
+      "video_id": "-InG3p5Oz_U",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010309",
+      "title": "قصص الانبياء 77~62",
+      "episode": 9,
+      "thumbnail": "https://i.ytimg.com/vi/pv7VF2i2pug/hqdefault.jpg",
+      "video_id": "pv7VF2i2pug",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010310",
+      "title": "ادم ادريس نوح هود صالح لوط إبراهيم اسماعيل إسحاق يعقوب يوسف شعيب موسى هارون اسماء الأنبياء",
+      "episode": 10,
+      "thumbnail": "https://i.ytimg.com/vi/uQvGWuq-cak/hqdefault.jpg",
+      "video_id": "uQvGWuq-cak",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010311",
+      "title": "اقتباسات - سلسلة قصص الأنبياء | قصة شُعيب عليه السلام",
+      "episode": 11,
+      "thumbnail": "https://i.ytimg.com/vi/LU80tlTlkA4/hqdefault.jpg",
+      "video_id": "LU80tlTlkA4",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010312",
+      "title": "قصص الأنبياء كاملة للأطفال | آدم + يوسف + موسى + نوح + عيسى + يونس وأكتر! 🌟 +74 دقيقة",
+      "episode": 12,
+      "thumbnail": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+      "video_id": "AuNcSZD4dK8",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010313",
+      "title": "النبوة والرسالة - قصص الأنبياء 77/01",
+      "episode": 13,
+      "thumbnail": "https://i.ytimg.com/vi/-InG3p5Oz_U/hqdefault.jpg",
+      "video_id": "-InG3p5Oz_U",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010314",
+      "title": "شرح جميع معجزات الانبياء في 15 دقيقة",
+      "episode": 14,
+      "thumbnail": "https://i.ytimg.com/vi/2B7BRVGVmss/hqdefault.jpg",
+      "video_id": "2B7BRVGVmss",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010315",
+      "title": "ادم ادريس نوح هود صالح لوط إبراهيم اسماعيل إسحاق يعقوب يوسف شعيب موسى هارون اسماء الأنبياء",
+      "episode": 15,
+      "thumbnail": "https://i.ytimg.com/vi/uQvGWuq-cak/hqdefault.jpg",
+      "video_id": "uQvGWuq-cak",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010316",
+      "title": "قصص الأنبياء كرتون | سيدنا ذو الكفل عليه السلام The Prophet DHUL KIFL | الحلقة  13",
+      "episode": 16,
+      "thumbnail": "https://i.ytimg.com/vi/GIF1dbVjUsw/hqdefault.jpg",
+      "video_id": "GIF1dbVjUsw",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010317",
+      "title": "شرح جميع معجزات الانبياء في 15 دقيقة",
+      "episode": 17,
+      "thumbnail": "https://i.ytimg.com/vi/2B7BRVGVmss/hqdefault.jpg",
+      "video_id": "2B7BRVGVmss",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010318",
+      "title": "قصص الأنبياء كاملة للأطفال 🌙✨ | إدريس - نوح - صالح - سليمان",
+      "episode": 18,
+      "thumbnail": "https://i.ytimg.com/vi/WW0bf6KA6Pw/hqdefault.jpg",
+      "video_id": "WW0bf6KA6Pw",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010319",
+      "title": "نبيل العوضي | قصة أنبياء الله (إلياس) (اليسع) (ذو الكفل) عليهم السلام",
+      "episode": 19,
+      "thumbnail": "https://i.ytimg.com/vi/lHcwOzXkyz8/hqdefault.jpg",
+      "video_id": "lHcwOzXkyz8",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010320",
+      "title": "نبيل العوضي | قصة أنبياء الله (إلياس) (اليسع) (ذو الكفل) عليهم السلام",
+      "episode": 20,
+      "thumbnail": "https://i.ytimg.com/vi/lHcwOzXkyz8/hqdefault.jpg",
+      "video_id": "lHcwOzXkyz8",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010321",
+      "title": "اقتباسات - سلسلة قصص الأنبياء | قصة يونس عليه السلام",
+      "episode": 21,
+      "thumbnail": "https://i.ytimg.com/vi/h7FpQjyeT5I/hqdefault.jpg",
+      "video_id": "h7FpQjyeT5I",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010322",
+      "title": "النبوة والرسالة - قصص الأنبياء 77/01",
+      "episode": 22,
+      "thumbnail": "https://i.ytimg.com/vi/-InG3p5Oz_U/hqdefault.jpg",
+      "video_id": "-InG3p5Oz_U",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010323",
+      "title": "اقتباسات - سلسلة قصص الأنبياء | قصة يحيى عليه السلام",
+      "episode": 23,
+      "thumbnail": "https://i.ytimg.com/vi/jv8fYodW5_M/hqdefault.jpg",
+      "video_id": "jv8fYodW5_M",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010324",
+      "title": "قصص الأنبياء كاملة للأطفال | آدم + يوسف + موسى + نوح + عيسى + يونس وأكتر! 🌟 +74 دقيقة",
+      "episode": 24,
+      "thumbnail": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+      "video_id": "AuNcSZD4dK8",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010325",
+      "title": "النبوة والرسالة - قصص الأنبياء 77/01",
+      "episode": 25,
+      "thumbnail": "https://i.ytimg.com/vi/-InG3p5Oz_U/hqdefault.jpg",
+      "video_id": "-InG3p5Oz_U",
+      "series_slug": "qisas_al_anbiya_ar",
+      "series_title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    }
+  ]
+}

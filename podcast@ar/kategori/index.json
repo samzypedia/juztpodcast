@@ -1,0 +1,11 @@
+[
+  {
+    "id": "cat_religi",
+    "slug": "religi",
+    "name": "Religi",
+    "thumbnail": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+    "total_series": 1,
+    "endpoint": "kategori/religi/index.json",
+    "status": "published"
+  }
+]

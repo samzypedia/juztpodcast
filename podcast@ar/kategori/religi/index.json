@@ -1,0 +1,30 @@
+{
+  "category": {
+    "id": "cat_religi",
+    "slug": "religi",
+    "name": "Religi"
+  },
+  "series": [
+    {
+      "id": "qisas_al_anbiya_ar",
+      "slug": "qisas_al_anbiya_ar",
+      "title": "Qisas_al_anbiya_ar",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "الحلقة 1 من سلسلة قصص الأنبياء باللغة العربية: قصة النبي آدم عليه السلام، أول البشر وأول الأنبياء في الإسلام، وما تحمله من عبر ودروس في الإيمان والهداية.",
+      "thumbnail": "https://i.ytimg.com/vi/AuNcSZD4dK8/hqdefault.jpg",
+      "author": "Broccole - بروكلي",
+      "total_episodes": 25,
+      "endpoint": "kategori/religi/series/qisas_al_anbiya_ar/index.json",
+      "tags": [
+        "nabi_adam",
+        "qisas_al_anbiya",
+        "25_nabi",
+        "kisah_islami",
+        "bahasa_arab"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
+    }
+  ]
+}
