@@ -4,7 +4,7 @@
     "slug": "religi",
     "name": "Religi",
     "thumbnail": "https://i.ytimg.com/vi/suzwvHamEus/hqdefault.jpg",
-    "total_series": 2,
+    "total_series": 3,
     "endpoint": "kategori/religi/index.json",
     "status": "published"
   }
