@@ -1,0 +1,30 @@
+{
+  "category": {
+    "id": "cat_religi",
+    "slug": "religi",
+    "name": "Religi"
+  },
+  "series": [
+    {
+      "id": "stories_of_25_prophets_en",
+      "slug": "stories-of_25-prophets-en",
+      "title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "Episode 1 of the 25 Prophets series in English: the story of Prophet Adam (AS), the first human and prophet in Islam, based on the Quran and Hadith.",
+      "thumbnail": "https://i.ytimg.com/vi/xxnZuAHCAjY/hqdefault.jpg",
+      "author": "Stories of the Prophets - Quran Stories",
+      "total_episodes": 25,
+      "endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "tags": [
+        "prophet_adam",
+        "25_prophets",
+        "quran_stories",
+        "islamic_history",
+        "english_story"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
+    }
+  ]
+}

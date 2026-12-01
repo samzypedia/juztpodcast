@@ -1,0 +1,360 @@
+{
+  "server": {
+    "current": "en",
+    "folder": "podcast@en",
+    "name": "English",
+    "available_servers": [
+      {
+        "code": "en",
+        "folder": "podcast@en",
+        "name": "English"
+      },
+      {
+        "code": "main",
+        "folder": "podcast@main",
+        "name": "Indonesia"
+      }
+    ]
+  },
+  "stats": {
+    "total_categories": 1,
+    "total_series": 1,
+    "total_episodes": 25
+  },
+  "categories": [
+    {
+      "id": "cat_religi",
+      "slug": "religi",
+      "name": "Religi",
+      "thumbnail": "https://i.ytimg.com/vi/xxnZuAHCAjY/hqdefault.jpg",
+      "total_series": 1,
+      "endpoint": "kategori/religi/index.json",
+      "status": "published"
+    }
+  ],
+  "series": [
+    {
+      "id": "stories_of_25_prophets_en",
+      "slug": "stories-of_25-prophets-en",
+      "title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "category_name": "Religi",
+      "desc": "Episode 1 of the 25 Prophets series in English: the story of Prophet Adam (AS), the first human and prophet in Islam, based on the Quran and Hadith.",
+      "thumbnail": "https://i.ytimg.com/vi/xxnZuAHCAjY/hqdefault.jpg",
+      "author": "Stories of the Prophets - Quran Stories",
+      "total_episodes": 25,
+      "endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "tags": [
+        "prophet_adam",
+        "25_prophets",
+        "quran_stories",
+        "islamic_history",
+        "english_story"
+      ],
+      "status": "published",
+      "updated_at": "2026-12-01T00:00:00+07:00"
+    }
+  ],
+  "episodes_index": [
+    {
+      "id": "yt_202612010201",
+      "title": "Prophet Stories In English | Prophet Adam (AS) | Stories Of The Prophets | Quran Stories",
+      "episode": 1,
+      "thumbnail": "https://i.ytimg.com/vi/xxnZuAHCAjY/hqdefault.jpg",
+      "video_id": "xxnZuAHCAjY",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010202",
+      "title": "The Story Of Prophet Idris (A.S) | English Islam Stories For Kids",
+      "episode": 2,
+      "thumbnail": "https://i.ytimg.com/vi/6mc47N74tNA/hqdefault.jpg",
+      "video_id": "6mc47N74tNA",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010203",
+      "title": "Prophet Stories In English | Prophet Nuh (AS) | Stories Of The Prophets | Quran Stories",
+      "episode": 3,
+      "thumbnail": "https://i.ytimg.com/vi/d2D6WuKlymM/hqdefault.jpg",
+      "video_id": "d2D6WuKlymM",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010204",
+      "title": "Quran Stories In English | Story of Prophet Hud (AS) | English Prophet Stories",
+      "episode": 4,
+      "thumbnail": "https://i.ytimg.com/vi/AKfke6r1qD4/hqdefault.jpg",
+      "video_id": "AKfke6r1qD4",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010205",
+      "title": "Prophet Stories In English | Prophet Saleh (AS) Story | Stories Of The Prophets | Quran Stories",
+      "episode": 5,
+      "thumbnail": "https://i.ytimg.com/vi/KZjf53aqCEs/hqdefault.jpg",
+      "video_id": "KZjf53aqCEs",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010206",
+      "title": "Prophet Stories In English | Prophet Ibrahim (AS) Story | Stories Of The Prophets",
+      "episode": 6,
+      "thumbnail": "https://i.ytimg.com/vi/lZu173pTldI/hqdefault.jpg",
+      "video_id": "lZu173pTldI",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010207",
+      "title": "Prophet Stories In English | Prophet Ishmael (AS) | Stories Of The Prophets | Quran Stories",
+      "episode": 7,
+      "thumbnail": "https://i.ytimg.com/vi/YClgqtF9bPU/hqdefault.jpg",
+      "video_id": "YClgqtF9bPU",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010208",
+      "title": "Prophet Stories In English | Prophet Ishaq (AS) And Yaqub (AS) | Stories Of The Prophets",
+      "episode": 8,
+      "thumbnail": "https://i.ytimg.com/vi/zKZYclIe1-E/hqdefault.jpg",
+      "video_id": "zKZYclIe1-E",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010209",
+      "title": "Prophet Stories In English | Prophet Ishaq (AS) And Yaqub (AS) | Stories Of The Prophets",
+      "episode": 9,
+      "thumbnail": "https://i.ytimg.com/vi/zKZYclIe1-E/hqdefault.jpg",
+      "video_id": "zKZYclIe1-E",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010210",
+      "title": "Prophet Stories In English | Prophet Lut (AS) | Stories Of The Prophets | Quran Stories",
+      "episode": 10,
+      "thumbnail": "https://i.ytimg.com/vi/am6y4Sh6XNc/hqdefault.jpg",
+      "video_id": "am6y4Sh6XNc",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010211",
+      "title": "Prophet Stories In English | Prophet Shuaib (AS) | Stories Of The Prophets | Quran Stories",
+      "episode": 11,
+      "thumbnail": "https://i.ytimg.com/vi/UgMs1DEaOzs/hqdefault.jpg",
+      "video_id": "UgMs1DEaOzs",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010212",
+      "title": "Prophet Stories In English | Prophet Yusuf (AS) | Part 1 | Stories Of The Prophets | Quran Stories",
+      "episode": 12,
+      "thumbnail": "https://i.ytimg.com/vi/gadnINKEibU/hqdefault.jpg",
+      "video_id": "gadnINKEibU",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010213",
+      "title": "Prophet Stories In English | Story of Prophet Ayub (AS) | Stories Of The Prophets | Quran Stories",
+      "episode": 13,
+      "thumbnail": "https://i.ytimg.com/vi/SvcSVsgy09M/hqdefault.jpg",
+      "video_id": "SvcSVsgy09M",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010214",
+      "title": "Prophet Stories In English | Prophet Musa (AS) | Part 4 | Stories Of The Prophets | Quran Stories",
+      "episode": 14,
+      "thumbnail": "https://i.ytimg.com/vi/E40QshQOyc8/hqdefault.jpg",
+      "video_id": "E40QshQOyc8",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010215",
+      "title": "Stories from the Quran (Ep. 11–15) | Prophet Yusuf, Ayyub, Shuaib, Musa & Harun",
+      "episode": 15,
+      "thumbnail": "https://i.ytimg.com/vi/NRZYZupKESI/hqdefault.jpg",
+      "video_id": "NRZYZupKESI",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010216",
+      "title": "Prophet Stories DHUL KIFL (AS) | Islamic Cartoon | Quran Stories | Islamic Children Videos - Ep 24",
+      "episode": 16,
+      "thumbnail": "https://i.ytimg.com/vi/yUfh3dEZVdY/hqdefault.jpg",
+      "video_id": "yUfh3dEZVdY",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010217",
+      "title": "Prophet Stories In English | Prophet Dawud (AS) | Part 2 |  Stories Of The Prophets | Quran Stories",
+      "episode": 17,
+      "thumbnail": "https://i.ytimg.com/vi/mqKiZVXZgPw/hqdefault.jpg",
+      "video_id": "mqKiZVXZgPw",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010218",
+      "title": "Prophet Stories In English | Prophet Sulaiman (AS) Story|  Stories Of The Prophets | Quran Stories",
+      "episode": 18,
+      "thumbnail": "https://i.ytimg.com/vi/U2MKoxtvCII/hqdefault.jpg",
+      "video_id": "U2MKoxtvCII",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010219",
+      "title": "The Story of Prophet Ilyas a.s (Elijah) : A Story of Faith | Islamic Prophet Story for Kids",
+      "episode": 19,
+      "thumbnail": "https://i.ytimg.com/vi/BrXgLINRDMA/hqdefault.jpg",
+      "video_id": "BrXgLINRDMA",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010220",
+      "title": "[BE042] Ilyas AS & Al Yasa' AS",
+      "episode": 20,
+      "thumbnail": "https://i.ytimg.com/vi/RdkQf-fiAko/hqdefault.jpg",
+      "video_id": "RdkQf-fiAko",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010221",
+      "title": "Prophet Stories In English | Story of Prophet Yunus (AS) | Stories Of The Prophets | Quran Stories",
+      "episode": 21,
+      "thumbnail": "https://i.ytimg.com/vi/ICbA_GMZQoY/hqdefault.jpg",
+      "video_id": "ICbA_GMZQoY",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010222",
+      "title": "THE STORIES OF ILYAS, DHUL KIFL, ZAKARIYA AND YAHYA (A.S)",
+      "episode": 22,
+      "thumbnail": "https://i.ytimg.com/vi/hAr2I6B6Mm0/hqdefault.jpg",
+      "video_id": "hAr2I6B6Mm0",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010223",
+      "title": "Prophet Stories In English | Prophet Yahya (AS) Story | Stories Of The Prophets | Quran Stories",
+      "episode": 23,
+      "thumbnail": "https://i.ytimg.com/vi/rGbzcz7tnz0/hqdefault.jpg",
+      "video_id": "rGbzcz7tnz0",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010224",
+      "title": "Prophet Stories In English | Prophet Isa (AS) Story | Stories Of The Prophets | Quran Stories",
+      "episode": 24,
+      "thumbnail": "https://i.ytimg.com/vi/J-fOJKnU3o8/hqdefault.jpg",
+      "video_id": "J-fOJKnU3o8",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    },
+    {
+      "id": "yt_202612010225",
+      "title": "Prophet Stories In English | Prophet Muhammad (SAW) | Part 1 | Stories Of The Prophets | Quran Story",
+      "episode": 25,
+      "thumbnail": "https://i.ytimg.com/vi/WEEORXFj-lo/hqdefault.jpg",
+      "video_id": "WEEORXFj-lo",
+      "series_slug": "stories-of_25-prophets-en",
+      "series_title": "Stories Of_25 Prophets En",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/stories-of_25-prophets-en/index.json",
+      "time_up": "2026-12-01T00:00:00+07:00"
+    }
+  ]
+}
