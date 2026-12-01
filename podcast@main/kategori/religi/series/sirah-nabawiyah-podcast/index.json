@@ -15,13 +15,11 @@
       "username": "khalidbasalamahofficial"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "sirah_nabawiyah_podcast",
       "episode": 1,
       "category": "Religi",
       "tags": ["sirah_nabawiyah", "khalid_basalamah", "podcast_islam", "sejarah_islam", "rasulullah"],
-      "views": 0,
-      "shares": 0,
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
@@ -42,21 +40,19 @@
       "username": "khalidbasalamahofficial"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "sirah_nabawiyah_podcast",
       "episode": 2,
       "category": "Religi",
       "tags": ["sirah_nabawiyah", "sejarah_makkah", "khalid_basalamah", "podcast_islam", "sejarah_islam"],
-      "views": 0,
-      "shares": 0,
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
   },
   {
     "id": "yt_202612010103",
-    "title": "Sirah Nabawiyah #6 : Dakwah Sembunyi-Sembunyi dan Terang-Terangan - Khalid Basalamah",
-    "desc": "Pembahasan fase awal dakwah Rasulullah SAW secara sembunyi-sembunyi hingga dakwah terang-terangan beserta tantangan yang dihadapi para sahabat.\n\n#SirahNabawiyah #DakwahRasulullah #KhalidBasalamah #KajianIslam #SejarahIslam #PodcastIslam",
+    "title": "Dakwah Sembunyi-Sembunyi dan Terang-Terangan - Khalid Basalamah",
+    "desc": "Pembahasan fase dakwah Rasulullah SAW secara sembunyi-sembunyi hingga dakwah terang-terangan beserta tantangan yang dihadapi para sahabat bersama Ustadz Khalid Basalamah.\n\n#SirahNabawiyah #DakwahRasulullah #KhalidBasalamah #KajianIslam #SejarahIslam #PodcastIslam",
     "thumbnail": "https://i.ytimg.com/vi/ifFndE-MkgA/hqdefault.jpg",
     "source": {
       "platform": "youtube",
@@ -69,13 +65,11 @@
       "username": "khalidbasalamahofficial"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "sirah_nabawiyah_podcast",
       "episode": 3,
       "category": "Religi",
       "tags": ["sirah_nabawiyah", "dakwah_rasulullah", "khalid_basalamah", "podcast_islam", "sejarah_islam"],
-      "views": 0,
-      "shares": 0,
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
@@ -96,13 +90,11 @@
       "username": "matanaqra"
     },
     "meta": {
-      "ai": "true",
+      "ai": "false",
       "series_id": "sirah_nabawiyah_podcast",
       "episode": 4,
       "category": "Religi",
       "tags": ["sirah_nabawiyah", "kadam_sidik", "mata_naqra", "podcast_islam", "sejarah_islam"],
-      "views": 0,
-      "shares": 0,
       "status": "published",
       "time_up": "2026-12-01T00:00:00+07:00"
     }
