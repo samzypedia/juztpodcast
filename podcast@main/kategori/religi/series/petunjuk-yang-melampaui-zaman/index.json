@@ -1,27 +1,32 @@
+
 [
   {
-    "id": "yt_0891753721",
-    "title": "PETUNJUK YANG MELAMPAUI ZAMAN - VOL1 - AL-QUR'AN & ALAM SEMESTA",
-    "desc": " Sumber\n\nInterview Dr. Alfred Kroner: \nGARIS EDAR TATA SURYA: \nJurnal Dr. Kate Russo: https://baas.aas.org/p...​\nNational Geo: https://www.nationalge... \n​awe#:~:text=SCIENCE",
+    "id": "yt_202612049111",
+    "title": "Petunjuk Yang Melampaui Zaman - VOL1 - AL-QUR'AN DAN ALAM SEMESTA",
+    "desc": "Source Youtube @kamarfilm4215",
     "thumbnail": "https://i.ytimg.com/vi/K3gX_Ajx7s4/hqdefault.jpg",
     "source": {
       "platform": "youtube",
-      "video_id": "suzwvHamEus",
+      "video_id": "K3gX_Ajx7s4",
       "url": "https://www.youtube.com/embed/K3gX_Ajx7s4",
-      "watch_url": "https://youtu.be/K3gX_Ajx7s4?si=HRGVFwrOv9DV1Sw0",
+      "watch_url": "http://www.youtube.com/watch?v=K3gX_Ajx7s4",
       "original_author": "Kamar Film"
     },
     "uploaded_by": {
-      "username": "kamarfilm4215"
+      "username": "@kamarfilm4215"
     },
     "meta": {
-      "ai": " false",
+      "ai": "false",
       "series_id": "petunjuk_yang_melampaui_zaman",
       "episode": 1,
       "category": "Religi",
-      "tags": ["alquran", "petunjuk", "melampaui_zaman", "alam_semesta"],
+      "tags": [
+        "petunjuk_zaman",
+        "petunjuk",
+        "alquran",
+        "alamSemesta",
+      ],
       "status": "published",
-      "time_up": "2026-12-01T00:00:00+07:00"
+      "time_up": "2026-12-04T08:30:00+07:00"
     }
-  },
-]
+  }
