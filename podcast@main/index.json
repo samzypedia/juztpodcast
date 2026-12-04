@@ -24,7 +24,7 @@
   "stats": {
     "total_categories": 1,
     "total_series": 5,
-    "total_episodes": 40
+    "total_episodes": 46
   },
   "categories": [
     {
@@ -65,19 +65,21 @@
       "title": "Petunjuk Yang Melampaui Zaman",
       "category_slug": "religi",
       "category_name": "Religi",
-      "desc": "Source Youtube @kamarfilm4215",
-      "thumbnail": "https://i.ytimg.com/vi/K3gX_Ajx7s4/hqdefault.jpg",
-      "author": "Kamar Film",
-      "total_episodes": 2,
+      "desc": "Seberapa luas alam semesta yang diciptakan Allah SWT? Bagaimana proses penciptaannya menurut Al-Qur'an dan sains? Kajian bersama Prof. Dr. Thomas Djamaluddin, M.Sc., peneliti astronomi BRIN, membahas penciptaan alam semesta dalam enam masa serta hikmah di balik kemegahannya.",
+      "thumbnail": "https://i.ytimg.com/vi/BA0vEPcU3kE/hqdefault.jpg",
+      "author": "Salman TV",
+      "total_episodes": 8,
       "endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
       "tags": [
         "petunjuk_zaman",
-        "petunjuk",
         "alquran",
-        "alamSemesta"
+        "alamSemesta",
+        "penciptaan",
+        "astronomi",
+        "sainsIslam"
       ],
       "status": "published",
-      "updated_at": "2026-12-04T08:50:00+07:00"
+      "updated_at": "2026-12-04T13:10:00+07:00"
     },
     {
       "id": "renungan_iman",
@@ -445,28 +447,100 @@
       "time_up": "2026-12-01T00:00:00+07:00"
     },
     {
-      "id": "yt_202612049111",
-      "title": "Petunjuk Yang Melampaui Zaman - VOL1 - AL-QUR'AN DAN ALAM SEMESTA",
-      "episode": 1,
-      "thumbnail": "https://i.ytimg.com/vi/K3gX_Ajx7s4/hqdefault.jpg",
-      "video_id": "K3gX_Ajx7s4",
+      "id": "yt_202612049113",
+      "title": "Penciptaan Alam Semesta | UFUK",
+      "episode": 3,
+      "thumbnail": "https://i.ytimg.com/vi/BA0vEPcU3kE/hqdefault.jpg",
+      "video_id": "BA0vEPcU3kE",
       "series_slug": "petunjuk-yang-melampaui-zaman",
       "series_title": "Petunjuk Yang Melampaui Zaman",
       "category_slug": "religi",
       "series_endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
-      "time_up": "2026-12-04T08:30:00+07:00"
+      "time_up": "2026-12-04T10:50:00+07:00"
     },
     {
-      "id": "yt_202612049112",
-      "title": "Pencipta Alam Semesta: Al-Qur'an vs Sains | PUTBAL",
-      "episode": 2,
-      "thumbnail": "https://i.ytimg.com/vi/FAKEUetF9qs/hqdefault.jpg",
-      "video_id": "FAKEUetF9qs",
+      "id": "yt_202612049114",
+      "title": "PENCIPTAAN MANUSIA DALAM PERSPEKTIF AL-QUR'AN & SAINS /PROCESS OF HUMAN CREATION IN QUR’AN & SCIENCE",
+      "episode": 4,
+      "thumbnail": "https://i.ytimg.com/vi/TqM805WLkGQ/hqdefault.jpg",
+      "video_id": "TqM805WLkGQ",
       "series_slug": "petunjuk-yang-melampaui-zaman",
       "series_title": "Petunjuk Yang Melampaui Zaman",
       "category_slug": "religi",
       "series_endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
-      "time_up": "2026-12-04T08:50:00+07:00"
+      "time_up": "2026-12-04T11:10:00+07:00"
+    },
+    {
+      "id": "yt_202612049115",
+      "title": "Proses Terjadinya Hujan Menurut Al-Qur'an dan Sains",
+      "episode": 5,
+      "thumbnail": "https://i.ytimg.com/vi/YT_42jtQanI/hqdefault.jpg",
+      "video_id": "YT_42jtQanI",
+      "series_slug": "petunjuk-yang-melampaui-zaman",
+      "series_title": "Petunjuk Yang Melampaui Zaman",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
+      "time_up": "2026-12-04T11:30:00+07:00"
+    },
+    {
+      "id": "yt_202612049116",
+      "title": "EKOTEOLOGI ALA AL-QUR`AN: APA KATA WAHYU DAN SAINS SOAL TUMBUHAN?",
+      "episode": 6,
+      "thumbnail": "https://i.ytimg.com/vi/Wt9e_5VLeLc/hqdefault.jpg",
+      "video_id": "Wt9e_5VLeLc",
+      "series_slug": "petunjuk-yang-melampaui-zaman",
+      "series_title": "Petunjuk Yang Melampaui Zaman",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
+      "time_up": "2026-12-04T11:50:00+07:00"
+    },
+    {
+      "id": "yt_202612049117",
+      "title": "🔴🗻Gunung dalam Al-Qur'an |👳‍♂️Dr. Eng. Asep Saepuloh, S.T, M. Eng.",
+      "episode": 7,
+      "thumbnail": "https://i.ytimg.com/vi/B3vdAf-rF5w/hqdefault.jpg",
+      "video_id": "B3vdAf-rF5w",
+      "series_slug": "petunjuk-yang-melampaui-zaman",
+      "series_title": "Petunjuk Yang Melampaui Zaman",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
+      "time_up": "2026-12-04T12:10:00+07:00"
+    },
+    {
+      "id": "yt_202612049118",
+      "title": "AL QURAN ISYARATKAN KEHIDUPAN DI LUAR PLANET BUMI",
+      "episode": 8,
+      "thumbnail": "https://i.ytimg.com/vi/hANILqCpcNc/hqdefault.jpg",
+      "video_id": "hANILqCpcNc",
+      "series_slug": "petunjuk-yang-melampaui-zaman",
+      "series_title": "Petunjuk Yang Melampaui Zaman",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
+      "time_up": "2026-12-04T12:30:00+07:00"
+    },
+    {
+      "id": "yt_202612049119",
+      "title": "KONDISI BUMI SA'AT KIAMAT DALAM PERSPEKTIF AL-QUR'AN DAN SAINS",
+      "episode": 9,
+      "thumbnail": "https://i.ytimg.com/vi/XCdWLNOSGqw/hqdefault.jpg",
+      "video_id": "XCdWLNOSGqw",
+      "series_slug": "petunjuk-yang-melampaui-zaman",
+      "series_title": "Petunjuk Yang Melampaui Zaman",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
+      "time_up": "2026-12-04T12:50:00+07:00"
+    },
+    {
+      "id": "yt_202612049120",
+      "title": "GAK BERIMAN !! Kalau Omongin Sains Ga Usah Bawa Quran - Reconnect With Quran Eps 16",
+      "episode": 10,
+      "thumbnail": "https://i.ytimg.com/vi/Wm2pUOPcCGs/hqdefault.jpg",
+      "video_id": "Wm2pUOPcCGs",
+      "series_slug": "petunjuk-yang-melampaui-zaman",
+      "series_title": "Petunjuk Yang Melampaui Zaman",
+      "category_slug": "religi",
+      "series_endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
+      "time_up": "2026-12-04T13:10:00+07:00"
     },
     {
       "id": "yt_202612010105",

@@ -32,19 +32,21 @@
       "title": "Petunjuk Yang Melampaui Zaman",
       "category_slug": "religi",
       "category_name": "Religi",
-      "desc": "Source Youtube @kamarfilm4215",
-      "thumbnail": "https://i.ytimg.com/vi/K3gX_Ajx7s4/hqdefault.jpg",
-      "author": "Kamar Film",
-      "total_episodes": 2,
+      "desc": "Seberapa luas alam semesta yang diciptakan Allah SWT? Bagaimana proses penciptaannya menurut Al-Qur'an dan sains? Kajian bersama Prof. Dr. Thomas Djamaluddin, M.Sc., peneliti astronomi BRIN, membahas penciptaan alam semesta dalam enam masa serta hikmah di balik kemegahannya.",
+      "thumbnail": "https://i.ytimg.com/vi/BA0vEPcU3kE/hqdefault.jpg",
+      "author": "Salman TV",
+      "total_episodes": 8,
       "endpoint": "kategori/religi/series/petunjuk-yang-melampaui-zaman/index.json",
       "tags": [
         "petunjuk_zaman",
-        "petunjuk",
         "alquran",
-        "alamSemesta"
+        "alamSemesta",
+        "penciptaan",
+        "astronomi",
+        "sainsIslam"
       ],
       "status": "published",
-      "updated_at": "2026-12-04T08:50:00+07:00"
+      "updated_at": "2026-12-04T13:10:00+07:00"
     },
     {
       "id": "renungan_iman",
