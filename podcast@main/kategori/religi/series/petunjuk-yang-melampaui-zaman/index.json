@@ -29,4 +29,35 @@
       "status": "published",
       "time_up": "2026-12-04T08:30:00+07:00"
     }
+  },
+  {
+    "id": "yt_202612049112",
+    "title": "Pencipta Alam Semesta: Al-Qur'an vs Sains | PUTBAL",
+    "desc": "Bagaimana alam semesta diciptakan menurut Al-Qur'an dan sains? Apakah teori Big Bang benar-benar ada di Al-Qur'an, atau itu cuma cocoklogi?",
+    "thumbnail": "https://i.ytimg.com/vi/FAKEUetF9qs/hqdefault.jpg",
+    "source": {
+      "platform": "youtube",
+      "video_id": "FAKEUetF9qs",
+      "url": "https://www.youtube.com/embed/FAKEUetF9qs",
+      "watch_url": "http://www.youtube.com/watch?v=FAKEUetF9qs",
+      "original_author": "Pandji Pragiwaksono"
+    },
+    "uploaded_by": {
+      "username": "pandji.pragiwaksono"
+    },
+    "meta": {
+      "ai": "false",
+      "series_id": "petunjuk_yang_melampaui_zaman",
+      "episode": 2,
+      "category": "Religi",
+      "tags": [
+        "PenciptaanAlamSemesta",
+        "PUTBAL",
+        "Felixsiauw",
+        "IslamdanSains",
+      ],
+      "status": "published",
+      "time_up": "2026-12-04T08:50:00+07:00"
+    }
   }
+]
